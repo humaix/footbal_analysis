@@ -1,0 +1,51 @@
+# ─── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+
+# ─── Virtual environments ──────────────────────────────────────────────────────
+venv/
+env/
+.venv/
+.env/
+
+# ─── Model weights (too large for Git — host externally) ──────────────────────
+models/*.pt
+models/*.pth
+models/*.onnx
+models/*.engine
+
+# ─── Input / Output videos ────────────────────────────────────────────────────
+input_videos/
+output_videos/
+
+# ─── Stub / cache files ───────────────────────────────────────────────────────
+stubs/*.pkl
+
+# ─── Jupyter Notebook checkpoints ────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ─── Dataset (large — use Roboflow link to download) ─────────────────────────
+football-players-detection.v1i.yolov8/
+
+# ─── IDE / Editor ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ─── OS ───────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+runs/
